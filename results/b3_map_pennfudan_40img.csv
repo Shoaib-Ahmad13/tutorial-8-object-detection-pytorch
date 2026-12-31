@@ -1,0 +1,4 @@
+model,mAP@0.5,mAP@0.75,mAP@[0.5:0.95],precision@0.5,recall@0.5,sec_per_image
+ResNet-50-FPN,0.965,0.95,0.824,0.45,1.0,2.49
+ResNet-50-FPN-v2,0.966,0.964,0.863,0.453,1.0,3.52
+MobileNet-V3-FPN,0.977,0.963,0.86,0.553,1.0,0.4

@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        { "name": "A1 Custom Faster R-CNN (steps 1-7)", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a1_custom_faster_rcnn.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "A2 IoU & mAP (steps 8-11)", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a2_iou_map_metrics.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "A3 Task: change layers", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a3_task_change_layers.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "A4 Task: random test", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a4_task_random_test.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "A5 Task: train (data/my_dataset)", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a5_task_train_custom_dataset.py", "args": ["--data-dir", "data/my_dataset"],
+          "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "A6 Task: test trained model", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/a6_task_test_custom_dataset.py",
+          "args": ["--checkpoint", "outputs/train/my_dataset_mobilenet_v3_fpn/best_model.pth"],
+          "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "B1 Pre-trained detection", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/b1_pretrained_detection.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "B2 Task: compare backbones", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/b2_task_compare_backbones.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "B3 Task: evaluate mAP (Penn-Fudan)", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/b3_task_evaluate_map.py", "args": ["--max-images", "40"],
+          "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+        { "name": "B4 Faster R-CNN maths", "type": "debugpy", "request": "launch",
+          "program": "${workspaceFolder}/b4_faster_rcnn_math.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" }
+    ]
+}

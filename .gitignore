@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets (downloaded / generated / your labelled images)
+data/*
+!data/.gitkeep
+# my own photos are private: data/blue_marker/ is never committed
+
+# Generated outputs and model checkpoints
+outputs/*
+!outputs/.gitkeep
+*.pth
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/

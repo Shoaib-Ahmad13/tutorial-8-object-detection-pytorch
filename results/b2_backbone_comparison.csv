@@ -1,0 +1,4 @@
+model,params_M,avg_inference_ms,detections
+ResNet-50-FPN,41.8,1658.0,3
+ResNet-50-FPN-v2,43.7,4069.0,3
+MobileNet-V3-FPN,19.4,209.0,4
