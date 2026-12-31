@@ -164,7 +164,7 @@ In comparison, the from-scratch custom backbone reached mAP@0.5 = 0.30 after 2 e
 
 **The data.** I photographed a blue marker with my phone, on many different backgrounds: white paper,
 chair fabric, a glass table, a keyboard, an electronics trainer board, a robot kit, and in my hand. I annotated
-every photo in **LabelMe**: 50 polygons, 9 rotated rectangles and 5 rectangles, one marker per photo.
+every photo in **LabelMe**: 88 polygons, 19 rotated rectangles and 45 rectangles, one marker per photo.
 
 LabelMe saves JSON, not Pascal VOC, so [`tools/convert_labelme.py`](tools/convert_labelme.py) converts it:
 * it applies each photo's EXIF orientation, as LabelMe displays it, and resizes the photos from 4000 × 3000 to
